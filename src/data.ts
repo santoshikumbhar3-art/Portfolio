@@ -1,0 +1,16 @@
+const gh="https://github.com/santoshikumbhar3-art";
+export const links={github:gh,linkedin:"https://www.linkedin.com/in/santoshi-kumbhar-356117286/",email:"santoshikumbhar3@gmail.com",fiverr:"" /* add your public URL */,resume:"/Santoshi_Kumbhar_Resume.pdf"};
+export type Project={name:string;text:string;problem:string;solution:string;stack:string[];points:string[];repo?:string;live?:string;
+ /* case study extras: shown only once you fill them */ architecture?:string;role?:string;challenges?:string;learnings?:string;screenshots?:string[]};
+export const projects:Project[]=[
+{name:"AI Research Intelligence Platform",text:"Work with research documents and explore information.",problem:"Finding information across research documents takes effort.",solution:"A research-focused workspace built around document workflows and retrieval concepts.",stack:["Frontend","Backend","Information retrieval"],points:["Research document workflows","Frontend and backend architecture","Cloud integrations are planned, not deployed to AWS"],repo:gh+"/research-ai",live:"https://research-ai-jet.vercel.app"},
+{name:"SecureMail Intelligence",text:"Analyzes suspicious emails and presents risk insights.",problem:"Suspicious emails are hard to judge at a glance.",solution:"An analysis workflow with risk classification, history and a dashboard.",stack:["Python","FastAPI","React","Vite","SQLite"],points:["Email analysis workflow","API integration","Analysis history and dashboard"],repo:gh+"/SecureMail-Intelligence"},
+{name:"Sonovision",text:"Open-source frontend work with an accessibility focus.",problem:"Interfaces need to work for more people.",solution:"Accessibility-focused improvements, audio controls and document viewer components.",stack:["Frontend","Accessibility","Open source"],points:["Accessible interfaces","Audio controls","Document viewer components"],repo:gh+"/Sonovision"},
+{name:"StudyFlow AI",text:"An AI-oriented study productivity project.",problem:"Students need help organizing study work.",solution:"A productivity tool for study workflows.",stack:["AI","Productivity"],points:["Add verified features and the repository link in src/data.ts"]}];
+export const skills:Record<string,[string,string][]>={
+Programming:[["Python","Scripting, APIs and AI work"],["Java","Object-oriented programming"],["JavaScript","Interactive web behaviour"],["HTML","Semantic page structure"],["CSS","Layout and styling"],["SQL","Querying relational data"]],
+Frontend:[["React","Component-based interfaces"],["Vite","Fast build tooling"],["Tailwind CSS","Utility-first styling"],["Responsive design","Layouts for every screen"]],
+Backend:[["FastAPI","Typed Python APIs"],["Flask","Lightweight web apps"],["SQLAlchemy","Python database toolkit"],["REST APIs","Client and server communication"]],
+Database:[["SQLite","Embedded database"],["SQL fundamentals","Tables, joins and queries"]],
+"AI and emerging":[["Artificial intelligence","Core interest"],["ML fundamentals","Learning how models learn"],["Generative AI","Building with language models"],["RAG concepts","Retrieval plus generation"],["Prompt engineering","Guiding model output"],["API integration","Connecting services"]],
+Tools:[["Git","Version control"],["GitHub","Collaboration and pull requests"],["VS Code","Daily editor"]]};
